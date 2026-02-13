@@ -1,5 +1,3 @@
-# Project Proposal: CSS Variables
-
 This is a project proposal drafted by Casey Watts (Maryland Department of Labor) and Matt Henry (Maryland Department of Labor) in February 2026. If this project proposal gets enough traction, we'll likely work on this in [the ogds-tokens repository](https://github.com/open-government-design-system/ogds-tokens).
 
 ## Summary
